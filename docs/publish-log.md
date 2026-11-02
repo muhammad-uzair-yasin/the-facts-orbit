@@ -143,3 +143,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 17 | 5 Signs You Have a Strong Personality | fdd42b3f-cee9-440f-b302-7a39f3a3a214 | (postsiva) e0937ac1-6ccf-4aad-ab57-4377d27825bf | 2026-11-17T14:00:00Z | scheduled via Postsiva |
 | Nov 18 | Why Doing the Hardest Thing First Wins | 71208a25-5a37-4977-a441-ec72cd176f3f | (postsiva) 4962e70b-56c3-4bae-83d4-ce2b15fc11cd | 2026-11-18T14:00:00Z | scheduled via Postsiva |
 | Nov 19 | 5 Signs People Secretly Admire You | db420997-becc-4e5a-88b8-3d1e11afc60c | (postsiva) d1627ada-589d-4533-abbf-02997c492bde | 2026-11-19T14:00:00Z | scheduled via Postsiva |
+| Nov 20 | 5 More Signs You're Smarter Than You Think (Part 2) | 09d1ec76-c131-4606-b96f-50ba08adc994 | (postsiva) db57c0c9-77c0-49ae-b6a1-b2398e708cb2 | 2026-11-20T14:00:00Z | scheduled via Postsiva |
