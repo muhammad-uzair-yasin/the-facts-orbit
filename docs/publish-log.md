@@ -119,3 +119,10 @@ Keyword-first descriptions (docs/descriptions-nov.json). Nov 1–5 are YouTube-n
 - Nov 28: fd15ad64-7a76-4a15-a894-296028313060
 - Nov 29: 243e8a05-5482-43eb-9069-87cddf3ab427
 - Nov 30: e674e2bc-ff22-409c-95ee-10218dbf59a0
+
+## Slot 2 — second daily video (psychology listicles, 14:00 UTC / 7 PM PKT), started Nov 2 2026
+Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube scheduling.
+
+| Date | Title | media_id | youtube_video_id | UTC | YouTube link |
+|---|---|---|---|---|---|
+| Nov 02 | 5 Signs You're Smarter Than You Think | 083526bc-8e2c-41d0-8bfd-d1c1d93d9148 | USWqwPu6PlY | 2026-11-02T14:00:00Z | https://youtu.be/USWqwPu6PlY |

@@ -10,3 +10,4 @@ engine/tts/*.onnx
 engine/tts/*.bin
 engine/src/build_*/
 episodes/*/qa/
+engine/tts/.venv/
