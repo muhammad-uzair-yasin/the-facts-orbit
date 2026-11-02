@@ -130,3 +130,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 04 | 5 Signs You're Doing Better Than You Think | 676e785b-46a2-4f16-8931-2705692bd839 | cBGRyVgb6nM | 2026-11-04T14:00:00Z | https://youtu.be/cBGRyVgb6nM |
 | Nov 05 | Why Kind People Are Secretly the Strongest | ac58bd6d-82b7-4415-8609-9b76a3d02564 | 4d_oBDOFVnU | 2026-11-05T14:00:00Z | https://youtu.be/4d_oBDOFVnU |
 | Nov 06 | 5 Habits Quietly Draining Your Energy | ecab5f01-306d-4602-8ce8-2c7f702ca2de | UxaFwoyPHpc | 2026-11-06T14:00:00Z | https://youtu.be/UxaFwoyPHpc |
+| Nov 07 | The 2-Minute Rule That Builds Any Habit | 50136c38-d270-4f56-b204-ef89c81cdbb0 | rEXRJcoFJI8 | 2026-11-07T14:00:00Z | https://youtu.be/rEXRJcoFJI8 |
