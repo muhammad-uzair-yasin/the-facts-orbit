@@ -140,3 +140,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 14 | 5 Signs You're Growing (Even If It Doesn't Feel Like It) | 8d8ddd09-07c7-444f-9beb-87996b9e26de | (postsiva) ed7d0133-0225-45d8-90c4-8bfd83c4cbcb | 2026-11-14T14:00:00Z | scheduled via Postsiva |
 | Nov 15 | 5 Morning Habits That Actually Change Your Life | f137d53b-331a-4ec0-aadd-1f13ebbb1298 | (postsiva) 141851af-0d91-41f1-ba94-e9b74865be72 | 2026-11-15T14:00:00Z | scheduled via Postsiva |
 | Nov 16 | Why Discipline Beats Motivation (Watch Till the End) | 5a672129-5f3a-40be-9992-00eb32c2aabf | (postsiva) c8c9c93f-99ad-40e8-afe2-46bf49dc0d93 | 2026-11-16T14:00:00Z | scheduled via Postsiva |
+| Nov 17 | 5 Signs You Have a Strong Personality | fdd42b3f-cee9-440f-b302-7a39f3a3a214 | (postsiva) e0937ac1-6ccf-4aad-ab57-4377d27825bf | 2026-11-17T14:00:00Z | scheduled via Postsiva |
