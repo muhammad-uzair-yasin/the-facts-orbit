@@ -137,3 +137,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 11 | 5 More Signs You're Stronger Than You Think (Part 2) | 1335fec2-68db-4bd8-b893-848a031a3e56 | -x7hlT_icBU | 2026-11-11T14:00:00Z | https://youtu.be/-x7hlT_icBU |
 | Nov 12 | 5 Things Confident People Never Do | f01683de-467a-420c-a875-2b7938779ba5 | (postsiva) e7fbfe25-b0bb-470f-938f-d4c632996a71 | 2026-11-12T14:00:00Z | scheduled via Postsiva |
 | Nov 13 | Why Comparing Yourself Is Stealing Your Joy | 40493684-bc9c-4d05-88a2-b70ce59735d7 | (postsiva) cccd5612-9722-4d12-892d-0ec4836a871b | 2026-11-13T14:00:00Z | scheduled via Postsiva |
+| Nov 14 | 5 Signs You're Growing (Even If It Doesn't Feel Like It) | 8d8ddd09-07c7-444f-9beb-87996b9e26de | (postsiva) ed7d0133-0225-45d8-90c4-8bfd83c4cbcb | 2026-11-14T14:00:00Z | scheduled via Postsiva |
