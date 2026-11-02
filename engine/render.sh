@@ -34,10 +34,11 @@ CHROME_ARG=()
 if [[ -n "${REMOTION_CHROME:-}" ]]; then CHROME_ARG=(--browser-executable="$REMOTION_CHROME")
 else for c in /opt/pw-browsers/chromium-*/chrome-linux64/chrome; do [[ -x "$c" ]] && CHROME_ARG=(--browser-executable="$c") && break; done; fi
 
+TIMEOUT_MS=${REMOTION_TIMEOUT:-240000}
 if [[ $MODE == still ]]; then
-  npx remotion still "$B/entry.tsx" "$COMP" "$OUT" --frame="$FRAME" "${CHROME_ARG[@]}" --log=error
+  npx remotion still "$B/entry.tsx" "$COMP" "$OUT" --frame="$FRAME" "${CHROME_ARG[@]}" --timeout="$TIMEOUT_MS" --log=error
 else
-  npx remotion render "$B/entry.tsx" "$COMP" "$OUT" "${CHROME_ARG[@]}" --concurrency=${RENDER_CONCURRENCY:-2} --log=error
+  npx remotion render "$B/entry.tsx" "$COMP" "$OUT" "${CHROME_ARG[@]}" --concurrency=${RENDER_CONCURRENCY:-2} --timeout="$TIMEOUT_MS" --log=error
   # master: -14 LUFS integrated, true peak <= -1.5 dBTP (YouTube/TikTok targets)
   ffmpeg -y -v error -i "$OUT" -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:a aac -b:a 192k "${OUT%.mp4}_m.mp4" && mv "${OUT%.mp4}_m.mp4" "$OUT"
   ffmpeg -y -v error -i "$OUT" -vf "select='not(mod(n\,150))',scale=270:-1,tile=6x3" -frames:v 1 "${OUT%.mp4}_sheet.jpg" || true
