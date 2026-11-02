@@ -135,3 +135,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 09 | Why You're Tired All the Time (It's Not Sleep) | 7883a22b-6db4-4a0e-90d9-1a753a01c30f | WN3i0DXMC3Y | 2026-11-09T14:00:00Z | https://youtu.be/WN3i0DXMC3Y |
 | Nov 10 | 5 Signs You're an Overthinker (and How to Stop) | 1660c4b8-e226-4a66-a493-ed67c60d3aa6 | Lk7BAvo7XNc | 2026-11-10T14:00:00Z | https://youtu.be/Lk7BAvo7XNc |
 | Nov 11 | 5 More Signs You're Stronger Than You Think (Part 2) | 1335fec2-68db-4bd8-b893-848a031a3e56 | -x7hlT_icBU | 2026-11-11T14:00:00Z | https://youtu.be/-x7hlT_icBU |
+| Nov 12 | 5 Things Confident People Never Do | f01683de-467a-420c-a875-2b7938779ba5 | (postsiva) e7fbfe25-b0bb-470f-938f-d4c632996a71 | 2026-11-12T14:00:00Z | scheduled via Postsiva |
