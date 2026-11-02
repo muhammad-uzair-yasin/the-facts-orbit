@@ -146,3 +146,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 20 | 5 More Signs You're Smarter Than You Think (Part 2) | 09d1ec76-c131-4606-b96f-50ba08adc994 | (postsiva) db57c0c9-77c0-49ae-b6a1-b2398e708cb2 | 2026-11-20T14:00:00Z | scheduled via Postsiva |
 | Nov 21 | Why Boredom Is Actually Good for You | 300970d2-888a-4c47-b6b7-0cfdad82e980 | (postsiva) 6f71a48b-1100-4e22-bd8d-0fda68a2bbb9 | 2026-11-21T14:00:00Z | scheduled via Postsiva |
 | Nov 22 | 5 Signs You're Healing Emotionally | e5ebeabc-7a9e-4e99-8991-e73baa0912f1 | (postsiva) b2e43e50-5e6a-4cb0-95bd-0018c77af91d | 2026-11-22T14:00:00Z | scheduled via Postsiva |
+| Nov 23 | The 1% Rule That Changes Everything | 278e90cb-c3d9-4ff4-b10e-e7d4f757844b | (postsiva) a9f787e8-ac17-4187-a27c-1aa5e5962608 | 2026-11-23T14:00:00Z | scheduled via Postsiva |
