@@ -126,3 +126,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Date | Title | media_id | youtube_video_id | UTC | YouTube link |
 |---|---|---|---|---|---|
 | Nov 02 | 5 Signs You're Smarter Than You Think | 083526bc-8e2c-41d0-8bfd-d1c1d93d9148 | USWqwPu6PlY | 2026-11-02T14:00:00Z | https://youtu.be/USWqwPu6PlY |
+| Nov 03 | Watch This When You Feel Like Giving Up | 137dfb6f-aca3-4f46-9472-34a8d4c3d038 | R3VIsMxK2Gw | 2026-11-03T14:00:00Z | https://youtu.be/R3VIsMxK2Gw |
