@@ -132,3 +132,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 06 | 5 Habits Quietly Draining Your Energy | ecab5f01-306d-4602-8ce8-2c7f702ca2de | UxaFwoyPHpc | 2026-11-06T14:00:00Z | https://youtu.be/UxaFwoyPHpc |
 | Nov 07 | The 2-Minute Rule That Builds Any Habit | 50136c38-d270-4f56-b204-ef89c81cdbb0 | rEXRJcoFJI8 | 2026-11-07T14:00:00Z | https://youtu.be/rEXRJcoFJI8 |
 | Nov 08 | 5 Signs Someone Secretly Respects You | 085e9eb2-fedc-4fd8-bb7c-c57910cf632d | 11lnw61A2F8 | 2026-11-08T14:00:00Z | https://youtu.be/11lnw61A2F8 |
+| Nov 09 | Why You're Tired All the Time (It's Not Sleep) | 7883a22b-6db4-4a0e-90d9-1a753a01c30f | WN3i0DXMC3Y | 2026-11-09T14:00:00Z | https://youtu.be/WN3i0DXMC3Y |
