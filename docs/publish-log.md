@@ -151,3 +151,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 25 | 5 Quiet Signs of High Intelligence | 213b803c-7849-4d5b-ba3b-6589df1c9e69 | (postsiva) 7f271313-a4ef-4cfd-898e-25fda5e5e83b | 2026-11-25T14:00:00Z | scheduled via Postsiva |
 | Nov 26 | Why Rest Is Not Laziness | 39fe5777-d2dd-42da-a307-c223ae5ef2d1 | (postsiva) 2e7bb9b0-196c-4932-bc1d-0b52eebfb047 | 2026-11-26T14:00:00Z | scheduled via Postsiva |
 | Nov 27 | 5 More Habits Quietly Draining Your Energy (Part 2) | e2fde598-f2b1-4493-83a1-08de417afb32 | (postsiva) 0ebd8bdd-8c97-4089-8bd2-4a8e051122b8 | 2026-11-27T14:00:00Z | scheduled via Postsiva |
+| Nov 28 | 5 Signs You're Becoming Your Best Self | d01c9743-c274-4b69-b4f3-40a299e17a35 | (postsiva) 7f6c35c6-f69f-4aae-b47a-8e030b3f7a21 | 2026-11-28T14:00:00Z | scheduled via Postsiva |
