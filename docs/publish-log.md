@@ -148,3 +148,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 22 | 5 Signs You're Healing Emotionally | e5ebeabc-7a9e-4e99-8991-e73baa0912f1 | (postsiva) b2e43e50-5e6a-4cb0-95bd-0018c77af91d | 2026-11-22T14:00:00Z | scheduled via Postsiva |
 | Nov 23 | The 1% Rule That Changes Everything | 278e90cb-c3d9-4ff4-b10e-e7d4f757844b | (postsiva) a9f787e8-ac17-4187-a27c-1aa5e5962608 | 2026-11-23T14:00:00Z | scheduled via Postsiva |
 | Nov 24 | 5 Signs You're More Disciplined Than You Think | 90f79c54-671c-4fbd-97b7-d3939f8ef2f0 | (postsiva) 0590a6ff-8a30-4eae-81ee-7e87e4d4e981 | 2026-11-24T14:00:00Z | scheduled via Postsiva |
+| Nov 25 | 5 Quiet Signs of High Intelligence | 213b803c-7849-4d5b-ba3b-6589df1c9e69 | (postsiva) 7f271313-a4ef-4cfd-898e-25fda5e5e83b | 2026-11-25T14:00:00Z | scheduled via Postsiva |
