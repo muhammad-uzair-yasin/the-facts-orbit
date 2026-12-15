@@ -16,6 +16,8 @@ One video per day. End line of every video: *"Subscribe for a new fact every sin
 - Nov 1–7: 7 films rendered, uploaded and scheduled for US prime time (weekdays 21:00 UTC, weekends 17:00 UTC).
 - Nov 8–30: 23 films in the **Q&A duo format** (a cast character asks with their own Kokoro voice, Adam `am_adam` explains). All rendered, passed the 2-pass QA, and were uploaded and scheduled on Nov 1. IDs are in docs/publish-log.md. The brief is docs/film-brief-nov8-30.md. November is fully scheduled.
 
+- **Dec 15: first LONG-FORM pilot published:** "Why You Wake Up at 3 AM" (https://www.youtube.com/watch?v=3d7YDYBl1b8), series "Stone Age Brain". New pipeline: `episodes/longform-01-wake-up-at-3am/` (script → Uzair's ElevenLabs v4 voice → Deepgram word timings → 81 Google Flow scenes with our own cast in `brand/characters/` → Remotion 1920x1080 film → render on Modal with `engine/modal_render.py`). Read its BRIEF.md before making the next long-form. Channel branding drafts are in `brand/channel/` and **not applied** (Uzair said wait).
+
 ## Next actions
 1. December queue: validate demand first (YouTube search ceiling + median Short views), present topics to Uzair, then script → narrate (engine/tts/narrate.py) → gen_words → Film.tsx → render ONE AT A TIME (2 CPUs) → `python3 engine/qa/verify.py episodes/<ep>` and look at every passA/passB sheet → fix → upload → schedule.
 2. Fill in YouTube links in docs/publish-log.md as videos go live.

@@ -154,3 +154,4 @@ Brief: docs/film-brief-nov-slot2.md. Narration = Kokoro am_adam. Native YouTube 
 | Nov 28 | 5 Signs You're Becoming Your Best Self | d01c9743-c274-4b69-b4f3-40a299e17a35 | (postsiva) 7f6c35c6-f69f-4aae-b47a-8e030b3f7a21 | 2026-11-28T14:00:00Z | scheduled via Postsiva |
 | Nov 29 | How to Actually Stop Procrastinating | 7b7edf0a-09ea-4e01-b652-f79ccf5070a5 | (postsiva) fbfb573b-bce4-4d40-a10b-2b2e156643f1 | 2026-11-29T14:00:00Z | scheduled via Postsiva |
 | Nov 30 | Watch This on the Last Day of the Month | 3d6c52e4-f4c2-470f-88de-f7ed7d228fda | (postsiva) 28cb3014-28d3-47b2-83ff-17dab80d7266 | 2026-11-30T14:00:00Z | scheduled via Postsiva |
+| Dec 15 | LONG-FORM: Why You Wake Up at 3 AM (Your Stone Age Brain Is on Night Watch) | 1fc53a1a-5f92-4861-ac55-ff4e393fde4f | https://www.youtube.com/watch?v=3d7YDYBl1b8 | 2026-12-15T11:45Z | published now via Postsiva (public, thumbnail T3, category 27) |
