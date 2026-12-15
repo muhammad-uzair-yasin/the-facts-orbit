@@ -18,6 +18,8 @@ One video per day. End line of every video: *"Subscribe for a new fact every sin
 
 - **Dec 15: first LONG-FORM pilot published:** "Why You Wake Up at 3 AM" (https://www.youtube.com/watch?v=3d7YDYBl1b8), series "Stone Age Brain". New pipeline: `episodes/longform-01-wake-up-at-3am/` (script → Uzair's ElevenLabs v4 voice → Deepgram word timings → 81 Google Flow scenes with our own cast in `brand/characters/` → Remotion 1920x1080 film → render on Modal with `engine/modal_render.py`). Read its BRIEF.md before making the next long-form. Channel branding drafts are in `brand/channel/` and **not applied** (Uzair said wait).
 
+- **Skill:** the whole long-form pipeline (research → script → ElevenLabs → Flow cast/scenes → Deepgram → Remotion → Modal → Postsiva → Studio optimisation → Shorts → promotion) is documented as the project skill `.claude/skills/yt-creator/` (SKILL.md + references/01–19 + scripts/ + assets/). Use it for every new video.
+
 ## Next actions
 1. December queue: validate demand first (YouTube search ceiling + median Short views), present topics to Uzair, then script → narrate (engine/tts/narrate.py) → gen_words → Film.tsx → render ONE AT A TIME (2 CPUs) → `python3 engine/qa/verify.py episodes/<ep>` and look at every passA/passB sheet → fix → upload → schedule.
 2. Fill in YouTube links in docs/publish-log.md as videos go live.
